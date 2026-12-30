@@ -17,11 +17,8 @@ When two fingers bridge the open jumper wires (`R₂`), your skin resistance cha
 
 ## 🔌 Circuit Diagrams
 
-### Landscape Schematic (16:9)
-![NE555 Body-Resistance Touch Synth Circuit Diagram (16:9)](./ne555_circuit_16x9.png)
 
-### Vertical / Mobile Schematic (9:16)
-> Handy for saving on your phone while wiring on a breadboard: [ne555_circuit_9x16.png](./ne555_circuit_9x16.png)
+![NE555 Body-Resistance Touch Synth Circuit Diagram ](./Circuit.png)
 
 ---
 
