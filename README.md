@@ -8,7 +8,7 @@ When two fingers bridge the open jumper wires (`R₂`), your skin resistance cha
 
 ## 🎥 Watch the Full Tutorial & Follow
 
-- **Full Tutorial Video:** [Watch on Pandu's Tech Lab (YouTube)](https://www.youtube.com/@PandusTechLab) *(replace with exact NE555 video URL after upload!)*
+- **Full Tutorial Video:** [Watch on Pandu's Tech Lab (YouTube)](https://youtu.be/2EVjr5o0GVA)
 - **YouTube Channel:** [Pandu's Tech Lab](https://www.youtube.com/@PandusTechLab)
 - **Instagram:** [@pandutechlab](https://instagram.com/pandutechlab)
 - **GitHub:** [PanduTechLab](https://github.com/PanduTechLab)
